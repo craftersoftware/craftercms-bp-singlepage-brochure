@@ -6,22 +6,10 @@
    <content-type>/page/entry</content-type>
    <properties>
       <property>
-         <name>placeInNav</name>
-         <label>Show In Nav</label>
-         <value>true</value>
-         <type>boolean</type>
-      </property>
-      <property>
          <name>display-template</name>
          <label>Display Template</label>
          <value>/templates/web/entry.ftl</value>
          <type>template</type>
-      </property>
-      <property>
-         <name>descriptor-mapper</name>
-         <label>Descriptor Mapper</label>
-         <value>hierarchical-mapper</value>
-         <type>string</type>
       </property>
       <property>
          <name>no-template-required</name>
@@ -280,4 +268,5 @@
          </properties>
       </datasource>
    </datasources>
+   <previewable>true</previewable>
 </form>
